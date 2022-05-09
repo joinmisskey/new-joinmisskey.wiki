@@ -19,6 +19,8 @@ The data is collected anonymously and does not personally identify you.
 Users can disable personalized ads in [Ad settings on the Google's website](https://www.google.com/settings/ads).
 
 ## About analytics
+You can deny analytics by disabling cookies.
+
 [Please visit Google's page to learn about how data is collected and processed by Google Analytics.](https://www.google.com/intl/ja/policies/privacy/partners/)
 
 The results of the analysis of the information obtained by analytics may be shared among Misskey development members and on the Internet in a form that does not personally identify users.
