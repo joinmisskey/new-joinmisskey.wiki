@@ -1,4 +1,4 @@
-English version
+[English version](https://github.com/joinmisskey/new-joinmisskey/wiki/About-advertisements-on-joinmisskey---Privacy-Policy)
 
 # joinmisskeyの広告について
 
