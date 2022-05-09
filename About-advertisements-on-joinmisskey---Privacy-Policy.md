@@ -1,3 +1,5 @@
+[日本語版](https://github.com/joinmisskey/new-joinmisskey/wiki/joinmisskey%E3%81%AE%E5%BA%83%E5%91%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%83%BB%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC)  
+If there are any errors in the English translation, the Japanese version will take precedence.
 
 # About advertisements on joinmisskey
 
