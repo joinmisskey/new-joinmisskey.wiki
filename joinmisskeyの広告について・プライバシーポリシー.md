@@ -18,6 +18,8 @@ joinmisskeyでは、広告のパーソナライズや効果測定、ならびに
 ユーザーは、[Google社サイトでの広告設定](https://www.google.com/settings/ads)にてパーソナライズ広告を無効にできます。
 
 ## アナリティクスについて
+Cookieを無効にすることでアナリティクスを拒否できます。
+
 [Google アナリティクスでデータが収集、処理される仕組みについてはGoogle社のページにてご確認ください。](https://www.google.com/intl/ja/policies/privacy/partners/)
 
 アナリティクスによって得られた情報の分析結果については、個人を特定できない形でMisskey開発メンバー間やインターネット上で共有させていただく場合があります。
