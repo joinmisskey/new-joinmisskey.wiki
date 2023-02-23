@@ -2,9 +2,9 @@
 
 # joinmisskeyの広告について
 
-分散SNSに共感する方々には広告が嫌いな方が多いことは知っているのですが、より多くの時間をMisskey開発にかけるために広告を付けさせていただいております。
+分散SNSに共感する方々には広告が嫌いな方が多いことは知っているのですが、より多くの時間をMisskey開発にかけるために広告を付けさせていただいておりました。
 
-[syuiloのPatreon](https://www.patreon.com/syuilo)における収入が$2,000/月を超えた場合には、広告を取り外すことをお約束致します。
+[syuiloのPatreon](https://www.patreon.com/syuilo)における収入が$2,000/月を超えている間は、広告を付けておりません。
 
 # プライバシーポリシー
 joinmisskeyでは、Google社によって提供されている[Google AdSense (広告表示・収益化のため)](https://www.google.com/intl/ja_jp/adsense/start/)および[Google Analytics (ユーザー行動データ収集・解析のため)](https://marketingplatform.google.com/intl/ja/about/analytics/)を利用しています。
