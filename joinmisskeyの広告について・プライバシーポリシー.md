@@ -6,7 +6,7 @@
 
 [syuiloのPatreon](https://www.patreon.com/syuilo)における収入が$2,000/月を超えている間は、広告を付けておりません。
 
-2023/2/23 syuiloのPatreonが$2000/月を超えたため、広告が取り外されました
+- 2023/2/23 syuiloのPatreonが$2000/月を超えたため、広告が取り外されました
 
 # プライバシーポリシー
 joinmisskeyでは、Google社によって提供されている[Google AdSense (広告表示・収益化のため)](https://www.google.com/intl/ja_jp/adsense/start/)および[Google Analytics (ユーザー行動データ収集・解析のため)](https://marketingplatform.google.com/intl/ja/about/analytics/)を利用しています。
